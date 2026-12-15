@@ -1,5 +1,20 @@
 [
-  { "name": "Asha Patil", "role": "Founder", "bio": "Started the business in 2015 and still leads every new project.", "sample": true },
-  { "name": "Rahul Deshmukh", "role": "Operations lead", "bio": "Makes sure every visit happens on time and to standard.", "sample": true },
-  { "name": "Neha Kulkarni", "role": "Customer care", "bio": "Your first point of contact for bookings and questions.", "sample": true }
+  {
+    "name": "Devendra Singhania",
+    "role": "Founder & Master Gemologist",
+    "bio": "Trained in Jaipur's Johari Bazaar, Devendra oversees diamond grading and syndicate polki sourcing.",
+    "sample": true
+  },
+  {
+    "name": "Meera Rathore",
+    "role": "Creative Director",
+    "bio": "Leads bridal and everyday collections, blending Rajasthani architectural motifs with minimal silhouettes.",
+    "sample": true
+  },
+  {
+    "name": "Ustad Salim Khan",
+    "role": "Head Jadau Karigar",
+    "bio": "Third-generation master goldsmith specialising in hand-beaten 22K kundan settings and reverse meenakari.",
+    "sample": true
+  }
 ]

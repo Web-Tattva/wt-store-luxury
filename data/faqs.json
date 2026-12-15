@@ -1,7 +1,22 @@
 [
-  { "question": "Which areas do you serve?", "answer": "We serve all of Pune and nearby areas. Message us your location and we will confirm availability." },
-  { "question": "How do I book?", "answer": "Call us, send a WhatsApp message or use the contact form. We will confirm a time slot that suits you." },
-  { "question": "How much does it cost?", "answer": "Prices depend on the service. You always get a clear quote before any work starts, with no hidden charges." },
-  { "question": "Which payment methods do you accept?", "answer": "We accept UPI, cards, bank transfer and cash." },
-  { "question": "Can I reschedule?", "answer": "Yes. Let us know at least a few hours in advance and we will find a new slot." }
+  {
+    "question": "Is every gold and diamond piece certified?",
+    "answer": "Yes. All 22K and 18K gold jewellery carries a BIS HUID 6-digit hallmark, and all solitaire and diamond pieces include an IGI or GIA laboratory certificate."
+  },
+  {
+    "question": "How does insured delivery work across India?",
+    "answer": "Every order is dispatched via insured armoured logistics in tamper-evident packaging. Signature and OTP verification are required at delivery at no extra cost above ₹25,000."
+  },
+  {
+    "question": "Can I customise ring size, bangle size, or metal tone?",
+    "answer": "Yes. Select your preferred size and metal finish on any product page, or tap 'Ask on WhatsApp' to request bespoke sizing or a custom bridal consultation."
+  },
+  {
+    "question": "What is your return, exchange, and buyback policy?",
+    "answer": "We offer a 15-day exchange or return on unworn, non-customised pieces with intact tags, plus a lifetime 100% prevailing gold-rate exchange and buyback guarantee."
+  },
+  {
+    "question": "Do you offer Cash on Delivery (COD)?",
+    "answer": "Cash on Delivery is available on orders up to ₹50,000 across major Indian pincodes. Higher-value orders can be paid via UPI, NetBanking, or Card."
+  }
 ]

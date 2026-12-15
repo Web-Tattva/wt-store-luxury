@@ -1,5 +1,23 @@
 [
-  { "name": "Priya S.", "location": "Kothrud", "quote": "On time, polite and the price was exactly what they quoted. Highly recommended.", "rating": 5, "sample": true },
-  { "name": "Amit K.", "location": "Baner", "quote": "Booked on WhatsApp in the morning and the job was done the same afternoon.", "rating": 5, "sample": true },
-  { "name": "Sneha R.", "location": "Viman Nagar", "quote": "Clear explanations and great follow-up. We have signed up for the annual plan.", "rating": 4, "sample": true }
+  {
+    "name": "Ananya Deshmukh",
+    "location": "Jaipur",
+    "quote": "My bridal polki choker arrived in an heirloom velvet box with full BIS HUID papers. The reverse meenakari finish is breathtaking.",
+    "rating": 5,
+    "sample": true
+  },
+  {
+    "name": "Rohan & Kavya Nair",
+    "location": "Bengaluru",
+    "quote": "We booked a video consultation on WhatsApp for our solitaire ring. Insured delivery reached Bengaluru in three days without a hitch.",
+    "rating": 5,
+    "sample": true
+  },
+  {
+    "name": "Shruti Agarwal",
+    "location": "New Delhi",
+    "quote": "The 22K filigree jhumkas are remarkably light on the ear yet look regal. Easily my most complimented heirloom piece.",
+    "rating": 5,
+    "sample": true
+  }
 ]

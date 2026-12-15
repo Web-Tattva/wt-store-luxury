@@ -1,0 +1,16 @@
+[
+  {
+    "code": "HERITAGE10",
+    "type": "percent",
+    "value": 10,
+    "minOrder": 25000,
+    "label": "10% off orders above ₹25,000"
+  },
+  {
+    "code": "ATELIER2500",
+    "type": "flat",
+    "value": 2500,
+    "minOrder": 50000,
+    "label": "₹2,500 off orders above ₹50,000"
+  }
+]

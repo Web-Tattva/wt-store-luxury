@@ -1,0 +1,54 @@
+[
+  {
+    "slug": "bridal-polki",
+    "title": "Bridal Polki & Kundan",
+    "subtitle": "Heirloom chokers, rani haars, and bridal sets handcrafted in Jaipur",
+    "description": "Uncut syndicate diamonds set in 22K hallmark gold using centuries-old Jadau and Meenakari artistry.",
+    "image": {
+      "src": "/images/bridal-necklace.webp",
+      "alt": "Handcrafted 22K gold and uncut polki bridal choker with pearl drops",
+      "width": 864,
+      "height": 1152
+    },
+    "featured": true
+  },
+  {
+    "slug": "solitaire-diamonds",
+    "title": "Solitaire & Fine Diamonds",
+    "subtitle": "IGI & GIA certified brilliance in 18K gold and platinum",
+    "description": "Timeless engagement solitaires, tennis bracelets, and minimalist diamond studs designed for everyday poise.",
+    "image": {
+      "src": "/images/ring-solitaire.webp",
+      "alt": "Classic solitaire diamond ring in warm gold setting",
+      "width": 1200,
+      "height": 1798
+    },
+    "featured": true
+  },
+  {
+    "slug": "everyday-gold",
+    "title": "Everyday 22K Gold",
+    "subtitle": "Sculpted pendants, delicate chains, and modern heritage bangles",
+    "description": "Lightweight, BIS HUID hallmarked 22K gold essentials crafted to transition effortlessly from desk to evening.",
+    "image": {
+      "src": "/images/pendant-gold.webp",
+      "alt": "Minimalist 22K gold pendant necklace",
+      "width": 1600,
+      "height": 2400
+    },
+    "featured": true
+  },
+  {
+    "slug": "temple-jhumkas",
+    "title": "Heritage Earrings & Bangles",
+    "subtitle": "Filigree jhumkas, chandbalis, and polki kadas",
+    "description": "Intricate bell jhumkas and hand-engraved kadas celebrating Rajasthan's royal karigari.",
+    "image": {
+      "src": "/images/earring-jhumka.webp",
+      "alt": "22K gold temple jhumka earrings with pearl drops",
+      "width": 864,
+      "height": 1152
+    },
+    "featured": true
+  }
+]

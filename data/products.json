@@ -1,0 +1,510 @@
+[
+  {
+    "slug": "maharani-polki-bridal-choker",
+    "sku": "KA-BP-101",
+    "title": "Maharani Uncut Polki Choker",
+    "subtitle": "22K Hallmarked Gold, Syndicate Polki & Basra-Style Pearls",
+    "collection": "bridal-polki",
+    "category": "Necklaces",
+    "price": 185000,
+    "compareAtPrice": 205000,
+    "badge": "Bridal Signature",
+    "inStock": true,
+    "featured": true,
+    "images": [
+      {
+        "src": "/images/bridal-necklace.webp",
+        "alt": "Maharani 22K gold and uncut polki bridal choker on cream linen",
+        "width": 864,
+        "height": 1152
+      },
+      {
+        "src": "/images/hero-jewellery.webp",
+        "alt": "Close-up editorial view of polki choker on travertine stone",
+        "width": 1152,
+        "height": 864
+      }
+    ],
+    "variants": [
+      {
+        "id": "22k-gold-std",
+        "label": "22K Yellow Gold · Adjustable Dori",
+        "metal": "22K Yellow Gold",
+        "size": "Adjustable",
+        "priceDelta": 0,
+        "skuSuffix": "YG",
+        "inStock": true
+      },
+      {
+        "id": "22k-antique-std",
+        "label": "22K Antique Matte · Adjustable Dori",
+        "metal": "22K Antique Gold",
+        "size": "Adjustable",
+        "priceDelta": 6500,
+        "skuSuffix": "AG",
+        "inStock": true
+      }
+    ],
+    "specs": [
+      { "label": "Gold Purity", "value": "22K (916) BIS HUID Hallmarked" },
+      { "label": "Gross Weight", "value": "48.4 g (approx.)" },
+      { "label": "Stone Type", "value": "Syndicate Uncut Polki & Freshwater Pearls" },
+      { "label": "Craftsmanship", "value": "Hand-set Jadau with Reverse Meenakari" }
+    ],
+    "description": [
+      "Handcrafted in our Johari Bazaar atelier over 140 karigar hours, the Maharani Choker pairs luminous uncut syndicate polki with hand-strung pearl drops.",
+      "Finished on the reverse with traditional Jaipur crimson and emerald meenakari so the piece rests softly against the collarbone."
+    ],
+    "care": [
+      "Store flat in the provided acid-free velvet box away from moisture and perfume.",
+      "Wipe gently with a dry chamois cloth after wear; avoid ultrasonic cleaners on Jadau."
+    ],
+    "relatedSlugs": ["jaipur-polki-kada-pair", "royal-filigree-jhumkas", "noor-polki-collar-necklace"]
+  },
+  {
+    "slug": "aura-solitaire-diamond-ring",
+    "sku": "KA-SD-204",
+    "title": "Aura 0.75ct Solitaire Ring",
+    "subtitle": "18K Hallmarked Gold & IGI Certified Natural Diamond",
+    "collection": "solitaire-diamonds",
+    "category": "Rings",
+    "price": 124000,
+    "badge": "Bestseller",
+    "inStock": true,
+    "featured": true,
+    "images": [
+      {
+        "src": "/images/ring-solitaire.webp",
+        "alt": "Aura 0.75ct solitaire diamond ring in 18K gold",
+        "width": 1200,
+        "height": 1798
+      },
+      {
+        "src": "/images/atelier-craft.webp",
+        "alt": "Master goldsmith inspecting hand-finished ring setting",
+        "width": 1152,
+        "height": 864
+      }
+    ],
+    "variants": [
+      {
+        "id": "18k-yg-12",
+        "label": "18K Yellow Gold · Size 12",
+        "metal": "18K Yellow Gold",
+        "size": "12 (IND)",
+        "priceDelta": 0,
+        "skuSuffix": "YG12",
+        "inStock": true
+      },
+      {
+        "id": "18k-yg-14",
+        "label": "18K Yellow Gold · Size 14",
+        "metal": "18K Yellow Gold",
+        "size": "14 (IND)",
+        "priceDelta": 0,
+        "skuSuffix": "YG14",
+        "inStock": true
+      },
+      {
+        "id": "18k-rg-12",
+        "label": "18K Rose Gold · Size 12",
+        "metal": "18K Rose Gold",
+        "size": "12 (IND)",
+        "priceDelta": 2000,
+        "skuSuffix": "RG12",
+        "inStock": true
+      },
+      {
+        "id": "pt-14",
+        "label": "950 Platinum · Size 14",
+        "metal": "950 Platinum",
+        "size": "14 (IND)",
+        "priceDelta": 14000,
+        "skuSuffix": "PT14",
+        "inStock": true
+      }
+    ],
+    "specs": [
+      { "label": "Diamond Weight", "value": "0.75 Carat Round Brilliant (EF / VVS1)" },
+      { "label": "Certification", "value": "IGI Certified + BIS HUID" },
+      { "label": "Band Width", "value": "1.8 mm Comfort Fit" }
+    ],
+    "description": [
+      "A low-profile four-prong cathedral setting engineered to let maximum light enter the 0.75 carat solitaire while sitting flush beside a wedding band.",
+      "Includes complimentary first-year resizing and lifetime ultrasonic cleaning at our Jaipur showroom."
+    ],
+    "care": [
+      "Remove before heavy gym workouts or gardening.",
+      "Clean monthly with warm water, mild soap, and a soft-bristle brush."
+    ],
+    "relatedSlugs": ["lumiere-diamond-tennis-bracelet", "celeste-diamond-studs", "vedika-minimal-gold-pendant"]
+  },
+  {
+    "slug": "jaipur-polki-kada-pair",
+    "sku": "KA-BP-108",
+    "title": "Jaipur Polki Kada Pair",
+    "subtitle": "22K Hallmarked Gold & Uncut Rose-Cut Polki",
+    "collection": "temple-jhumkas",
+    "category": "Bangles",
+    "price": 148000,
+    "badge": "Heirloom",
+    "inStock": true,
+    "featured": true,
+    "images": [
+      {
+        "src": "/images/bangle-kundan.webp",
+        "alt": "Pair of 22K gold bangles set with uncut polki diamonds on limestone",
+        "width": 864,
+        "height": 1152
+      },
+      {
+        "src": "/images/hero-jewellery.webp",
+        "alt": "Editorial styling of Jaipur polki jewellery on travertine",
+        "width": 1152,
+        "height": 864
+      }
+    ],
+    "variants": [
+      {
+        "id": "22k-24",
+        "label": "22K Yellow Gold · Size 2.4",
+        "metal": "22K Yellow Gold",
+        "size": "2.4 (IND)",
+        "priceDelta": 0,
+        "skuSuffix": "24",
+        "inStock": true
+      },
+      {
+        "id": "22k-26",
+        "label": "22K Yellow Gold · Size 2.6",
+        "metal": "22K Yellow Gold",
+        "size": "2.6 (IND)",
+        "priceDelta": 4000,
+        "skuSuffix": "26",
+        "inStock": true
+      },
+      {
+        "id": "22k-28",
+        "label": "22K Yellow Gold · Size 2.8",
+        "metal": "22K Yellow Gold",
+        "size": "2.8 (IND)",
+        "priceDelta": 8000,
+        "skuSuffix": "28",
+        "inStock": true
+      }
+    ],
+    "specs": [
+      { "label": "Gold Purity", "value": "22K (916) BIS HUID Hallmarked" },
+      { "label": "Pair Weight", "value": "36.2 g (approx.)" },
+      { "label": "Closure", "value": "Concealed Screw Clasp" }
+    ],
+    "description": [
+      "Hand-granulated gold beading frames each bezel-set uncut polki diamond around the full circumference of this regal bangle pair.",
+      "Fitted with a discreet screw clasp for effortless wrist comfort."
+    ],
+    "care": [
+      "Wrap each kada separately in soft muslin before placing in your locker.",
+      "Avoid direct contact with hairspray or lotion."
+    ],
+    "relatedSlugs": ["maharani-polki-bridal-choker", "royal-filigree-jhumkas"]
+  },
+  {
+    "slug": "lumiere-diamond-tennis-bracelet",
+    "sku": "KA-SD-212",
+    "title": "Lumière Diamond Tennis Bracelet",
+    "subtitle": "18K Gold & 2.40ct Natural Round Diamonds",
+    "collection": "solitaire-diamonds",
+    "category": "Bracelets",
+    "price": 162000,
+    "compareAtPrice": 175000,
+    "badge": "New",
+    "inStock": true,
+    "featured": true,
+    "images": [
+      {
+        "src": "/images/bracelet-tennis.webp",
+        "alt": "18K gold and diamond tennis bracelet coiled on natural linen",
+        "width": 864,
+        "height": 1152
+      },
+      {
+        "src": "/images/earring-diamond.webp",
+        "alt": "Matched diamond brilliance in 18K gold",
+        "width": 1200,
+        "height": 1200
+      }
+    ],
+    "variants": [
+      {
+        "id": "18k-yg-65",
+        "label": "18K Yellow Gold · 6.5 in",
+        "metal": "18K Yellow Gold",
+        "size": "6.5 inches",
+        "priceDelta": 0,
+        "skuSuffix": "YG65",
+        "inStock": true
+      },
+      {
+        "id": "18k-yg-70",
+        "label": "18K Yellow Gold · 7.0 in",
+        "metal": "18K Yellow Gold",
+        "size": "7.0 inches",
+        "priceDelta": 7500,
+        "skuSuffix": "YG70",
+        "inStock": true
+      },
+      {
+        "id": "18k-wg-65",
+        "label": "18K White Gold · 6.5 in",
+        "metal": "18K White Gold",
+        "size": "6.5 inches",
+        "priceDelta": 0,
+        "skuSuffix": "WG65",
+        "inStock": true
+      }
+    ],
+    "specs": [
+      { "label": "Total Diamond Weight", "value": "2.40 Carats (EF / VS)" },
+      { "label": "Gold Purity", "value": "18K (750) BIS HUID Hallmarked" },
+      { "label": "Clasp", "value": "Double-Safety Box Lock" }
+    ],
+    "description": [
+      "Sixty-two matched round brilliant diamonds articulated in fluid four-prong links that drape effortlessly along the wrist.",
+      "Secured with a double-latch box clasp for peace of mind during daily wear."
+    ],
+    "care": [
+      "Fasten the clasp before storing flat in its suede pouch.",
+      "Bring in annually for complimentary prong inspection."
+    ],
+    "relatedSlugs": ["aura-solitaire-diamond-ring", "celeste-diamond-studs"]
+  },
+  {
+    "slug": "royal-filigree-jhumkas",
+    "sku": "KA-TJ-305",
+    "title": "Royal Filigree Pearl Jhumkas",
+    "subtitle": "22K Hallmarked Gold & Hand-Strung Seed Pearls",
+    "collection": "temple-jhumkas",
+    "category": "Earrings",
+    "price": 68500,
+    "badge": "Bestseller",
+    "inStock": true,
+    "featured": true,
+    "images": [
+      {
+        "src": "/images/earring-jhumka.webp",
+        "alt": "22K gold filigree jhumka earrings with pearl drops on travertine",
+        "width": 864,
+        "height": 1152
+      },
+      {
+        "src": "/images/bridal-necklace.webp",
+        "alt": "Coordinating 22K gold and pearl bridal detail",
+        "width": 864,
+        "height": 1152
+      }
+    ],
+    "variants": [
+      {
+        "id": "22k-antique",
+        "label": "22K Antique Gold · Standard Post",
+        "metal": "22K Antique Gold",
+        "size": "38 mm Drop",
+        "priceDelta": 0,
+        "skuSuffix": "AG",
+        "inStock": true
+      },
+      {
+        "id": "22k-bright",
+        "label": "22K Bright Polish · Standard Post",
+        "metal": "22K Yellow Gold",
+        "size": "38 mm Drop",
+        "priceDelta": 0,
+        "skuSuffix": "YG",
+        "inStock": true
+      }
+    ],
+    "specs": [
+      { "label": "Gold Purity", "value": "22K (916) BIS HUID Hallmarked" },
+      { "label": "Weight", "value": "14.8 g per pair" },
+      { "label": "Back Closure", "value": "Screw-back Bombay Post" }
+    ],
+    "description": [
+      "Hollow-crafted domes adorned with fine rava granulation and delicate pearl fringes deliver dramatic presence without pulling on the earlobe.",
+      "Equipped with secure screw-back posts for all-day festive comfort."
+    ],
+    "care": [
+      "Store away from humidity to preserve pearl lustre.",
+      "Wipe with a soft dry cotton cloth after wear."
+    ],
+    "relatedSlugs": ["maharani-polki-bridal-choker", "jaipur-polki-kada-pair"]
+  },
+  {
+    "slug": "vedika-minimal-gold-pendant",
+    "sku": "KA-EG-402",
+    "title": "Vedika Sculpted Gold Pendant",
+    "subtitle": "22K Hallmarked Gold with Fine Box Chain",
+    "collection": "everyday-gold",
+    "category": "Pendants",
+    "price": 34500,
+    "inStock": true,
+    "featured": true,
+    "images": [
+      {
+        "src": "/images/pendant-gold.webp",
+        "alt": "Minimalist 22K gold pendant necklace",
+        "width": 1600,
+        "height": 2400
+      },
+      {
+        "src": "/images/atelier-craft.webp",
+        "alt": "Hand-finished 22K gold detailing at the atelier",
+        "width": 1152,
+        "height": 864
+      }
+    ],
+    "variants": [
+      {
+        "id": "22k-16in",
+        "label": "22K Yellow Gold · 16 in Chain",
+        "metal": "22K Yellow Gold",
+        "size": "16 inches",
+        "priceDelta": 0,
+        "skuSuffix": "16",
+        "inStock": true
+      },
+      {
+        "id": "22k-18in",
+        "label": "22K Yellow Gold · 18 in Chain",
+        "metal": "22K Yellow Gold",
+        "size": "18 inches",
+        "priceDelta": 3200,
+        "skuSuffix": "18",
+        "inStock": true
+      }
+    ],
+    "specs": [
+      { "label": "Gold Purity", "value": "22K (916) BIS HUID Hallmarked" },
+      { "label": "Total Weight", "value": "6.4 g (approx.)" },
+      { "label": "Chain Style", "value": "1.1 mm Italian Box Chain" }
+    ],
+    "description": [
+      "A fluid, architectural gold pendant suspended from an Italian-weave 22K box chain, designed for effortless daily layering.",
+      "Lightweight enough for everyday wear yet rich in 22-karat warmth."
+    ],
+    "care": [
+      "Lay flat when storing to prevent kinks in the fine box chain.",
+      "Rinse occasionally in lukewarm soapy water and pat dry."
+    ],
+    "relatedSlugs": ["celeste-diamond-studs", "aura-solitaire-diamond-ring"]
+  },
+  {
+    "slug": "celeste-diamond-studs",
+    "sku": "KA-SD-219",
+    "title": "Celeste Diamond Cluster Studs",
+    "subtitle": "18K Gold & 0.60ct IGI Certified Diamonds",
+    "collection": "solitaire-diamonds",
+    "category": "Earrings",
+    "price": 54000,
+    "inStock": true,
+    "featured": false,
+    "images": [
+      {
+        "src": "/images/earring-diamond.webp",
+        "alt": "Celeste 18K gold and diamond stud earrings",
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "src": "/images/bracelet-tennis.webp",
+        "alt": "Coordinating 18K diamond tennis bracelet",
+        "width": 864,
+        "height": 1152
+      }
+    ],
+    "variants": [
+      {
+        "id": "18k-yg",
+        "label": "18K Yellow Gold · Screw Back",
+        "metal": "18K Yellow Gold",
+        "size": "Standard",
+        "priceDelta": 0,
+        "skuSuffix": "YG",
+        "inStock": true
+      },
+      {
+        "id": "18k-wg",
+        "label": "18K White Gold · Screw Back",
+        "metal": "18K White Gold",
+        "size": "Standard",
+        "priceDelta": 0,
+        "skuSuffix": "WG",
+        "inStock": true
+      }
+    ],
+    "specs": [
+      { "label": "Diamond Weight", "value": "0.60 Carats Total (EF / VVS)" },
+      { "label": "Gold Purity", "value": "18K (750) BIS HUID Hallmarked" },
+      { "label": "Back Closure", "value": "Threaded Screw Post" }
+    ],
+    "description": [
+      "Precision-matched diamonds set in minimal bezel-prong mounts for continuous fire from morning meetings to evening dinners.",
+      "Includes IGI diamond dossier and BIS hallmark certificate."
+    ],
+    "care": [
+      "Store in individual compartments to prevent diamonds from scratching adjacent pieces.",
+      "Clean with mild soap and warm water."
+    ],
+    "relatedSlugs": ["lumiere-diamond-tennis-bracelet", "aura-solitaire-diamond-ring"]
+  },
+  {
+    "slug": "noor-polki-collar-necklace",
+    "sku": "KA-BP-115",
+    "title": "Noor Heritage Polki Collar",
+    "subtitle": "22K Hallmarked Gold, Uncut Polki & Pearl Drops",
+    "collection": "bridal-polki",
+    "category": "Necklaces",
+    "price": 235000,
+    "badge": "Atelier Limited",
+    "inStock": true,
+    "featured": false,
+    "images": [
+      {
+        "src": "/images/hero-jewellery.webp",
+        "alt": "Noor 22K gold and uncut polki collar necklace on travertine",
+        "width": 1152,
+        "height": 864
+      },
+      {
+        "src": "/images/bridal-necklace.webp",
+        "alt": "Detailed view of bridal polki setting and pearl drops",
+        "width": 864,
+        "height": 1152
+      }
+    ],
+    "variants": [
+      {
+        "id": "22k-yg-std",
+        "label": "22K Yellow Gold · Adjustable Silk Dori",
+        "metal": "22K Yellow Gold",
+        "size": "Adjustable",
+        "priceDelta": 0,
+        "skuSuffix": "YG",
+        "inStock": true
+      }
+    ],
+    "specs": [
+      { "label": "Gold Purity", "value": "22K (916) BIS HUID Hallmarked" },
+      { "label": "Gross Weight", "value": "61.0 g (approx.)" },
+      { "label": "Setting", "value": "24K Foil-Backed Kundan & Polki" }
+    ],
+    "description": [
+      "An heirloom-grade articulated collar composed of graduated polki rosettes that contour naturally to the neckline.",
+      "Hand-crafted in limited numbers at our Jaipur workshop."
+    ],
+    "care": [
+      "Always wear after applying fragrance and makeup.",
+      "Store flat in its custom velvet presentation case."
+    ],
+    "relatedSlugs": ["maharani-polki-bridal-choker", "jaipur-polki-kada-pair"]
+  }
+]

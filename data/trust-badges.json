@@ -1,0 +1,22 @@
+[
+  {
+    "icon": "shield-check",
+    "title": "BIS 916 HUID Hallmarked",
+    "description": "Every gold piece carries a government-verified 6-digit HUID hallmark and purity certificate."
+  },
+  {
+    "icon": "gem",
+    "title": "IGI & GIA Certified Diamonds",
+    "description": "Natural, conflict-free diamonds graded for cut, clarity, and carat with full certification."
+  },
+  {
+    "icon": "truck",
+    "title": "Insured Pan-India Delivery",
+    "description": "Complimentary tamper-proof, 100% insured armoured courier delivery across India."
+  },
+  {
+    "icon": "rotate-ccw",
+    "title": "15-Day Easy Exchange",
+    "description": "Transparent 15-day return or exchange policy plus lifetime 100% gold value buyback."
+  }
+]

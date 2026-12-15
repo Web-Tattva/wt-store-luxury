@@ -2,81 +2,93 @@
   "url": "https://example.com",
   "locale": "en-IN",
   "business": {
-    "name": "Sample Business",
-    "legalName": "Sample Business Private Limited",
-    "tagline": "Reliable local service, done right.",
-    "description": "Sample Business is a trusted local service provider in Pune. We help families and businesses with friendly, on-time and fairly priced service.",
-    "category": "general",
-    "foundedYear": 2015,
-    "priceRange": "₹₹"
+    "name": "Kaveri Atelier",
+    "legalName": "Kaveri Fine Jewels Pvt. Ltd.",
+    "tagline": "Jaipur Polki, Hallmarked Gold & Certified Solitaires",
+    "description": "An editorial fine jewellery house in Jaipur crafting BIS 916 HUID hallmarked gold, uncut syndicate polki, and IGI certified diamond heirlooms.",
+    "category": "jewelry-store",
+    "foundedYear": 1988,
+    "priceRange": "₹₹₹"
   },
   "contact": {
     "phone": "+91 98765 43210",
     "whatsapp": "919876543210",
-    "whatsappMessage": "Hi {name}, I found you on your website and would like to know more.",
-    "email": "hello@example.com",
+    "whatsappMessage": "Namaste {name}, I would like to book a private jewellery consultation.",
+    "email": "concierge@example.com",
     "address": {
-      "street": "Office 101, Sample Plaza, FC Road",
-      "locality": "Shivajinagar",
-      "city": "Pune",
-      "region": "Maharashtra",
-      "postalCode": "411005",
+      "street": "42 Johari Bazaar, Heritage Enclave",
+      "locality": "Johari Bazaar",
+      "city": "Jaipur",
+      "region": "Rajasthan",
+      "postalCode": "302003",
       "country": "India",
       "countryCode": "IN"
     },
     "geo": {
-      "lat": 18.5308,
-      "lng": 73.8475
+      "lat": 26.9196,
+      "lng": 75.8267
     },
     "hours": [
-      { "days": ["Mo", "Tu", "We", "Th", "Fr"], "opens": "09:30", "closes": "19:00" },
-      { "days": ["Sa"], "opens": "10:00", "closes": "16:00" }
+      { "days": ["Mo", "Tu", "We", "Th", "Fr", "Sa"], "opens": "10:30", "closes": "20:00" },
+      { "days": ["Su"], "opens": "11:30", "closes": "18:00" }
     ],
-    "hoursNote": "Closed on Sundays and public holidays."
+    "hoursNote": "Private bridal viewings available by appointment."
   },
   "social": [
-    { "platform": "facebook", "url": "https://www.facebook.com/", "label": "Facebook" },
-    { "platform": "instagram", "url": "https://www.instagram.com/", "label": "Instagram" },
-    { "platform": "youtube", "url": "https://www.youtube.com/", "label": "YouTube" },
-    { "platform": "linkedin", "url": "https://www.linkedin.com/", "label": "LinkedIn" }
+    { "platform": "instagram", "url": "https://instagram.com", "label": "Instagram" },
+    { "platform": "pinterest", "url": "https://pinterest.com", "label": "Pinterest" },
+    { "platform": "youtube", "url": "https://youtube.com", "label": "YouTube" }
   ],
   "youtube": {
-    "channelUrl": "https://www.youtube.com/",
-    "featuredVideoId": "aqz-KE-bpKQ",
-    "featuredVideoTitle": "A short look at how we work"
+    "channelUrl": "https://youtube.com"
   },
   "nav": {
     "main": [
-      { "label": "Home", "href": "/" },
+      { "label": "Shop", "href": "/shop" },
+      { "label": "Collections", "href": "/collections" },
       { "label": "About", "href": "/about" },
-      { "label": "Services", "href": "/services" },
-      { "label": "Gallery", "href": "/gallery" },
       { "label": "FAQ", "href": "/faq" },
       { "label": "Contact", "href": "/contact" }
     ],
-    "cta": { "label": "Book a visit", "href": "/contact" }
+    "cta": { "label": "Explore Shop", "href": "/shop" }
   },
   "footer": {
-    "about": "Friendly, reliable local service in Pune since 2015. Call or WhatsApp us any working day.",
+    "about": "Crafted in Jaipur's Johari Bazaar since 1988. Every creation is BIS HUID hallmarked, ethically sourced, and delivered insured across India.",
     "columns": [
       {
-        "title": "Explore",
+        "title": "Boutique",
         "links": [
-          { "label": "About us", "href": "/about" },
-          { "label": "Services", "href": "/services" },
-          { "label": "Gallery", "href": "/gallery" },
-          { "label": "FAQ", "href": "/faq" },
-          { "label": "Contact", "href": "/contact" }
+          { "label": "All Jewellery", "href": "/shop" },
+          { "label": "Collections", "href": "/collections" },
+          { "label": "Wishlist", "href": "/wishlist" },
+          { "label": "Search", "href": "/search" }
+        ]
+      },
+      {
+        "title": "House of Kaveri",
+        "links": [
+          { "label": "Our Atelier", "href": "/about" },
+          { "label": "Common Questions", "href": "/faq" },
+          { "label": "Private Appointment", "href": "/contact" }
+        ]
+      },
+      {
+        "title": "Client Care",
+        "links": [
+          { "label": "Insured Shipping", "href": "/legal/shipping" },
+          { "label": "15-Day Returns", "href": "/legal/returns" },
+          { "label": "Privacy Policy", "href": "/legal/privacy-policy" },
+          { "label": "Terms", "href": "/legal/terms-and-conditions" }
         ]
       }
     ],
     "copyright": "© {year} {name}. All rights reserved."
   },
   "seo": {
-    "titleTemplate": "%s | Sample Business",
-    "defaultTitle": "Sample Business | Reliable local service in Pune",
-    "description": "Sample Business offers reliable, fairly priced local services in Pune. Call or WhatsApp to book a visit.",
-    "keywords": ["local service Pune", "Sample Business", "Pune"],
+    "titleTemplate": "%s | Kaveri Atelier",
+    "defaultTitle": "Kaveri Atelier — Jaipur Polki, Hallmarked Gold & Fine Diamonds",
+    "description": "Discover handcrafted 22K gold, uncut syndicate polki, and IGI-certified diamond jewellery from Jaipur. Insured delivery across India.",
+    "keywords": ["jaipur jewellery", "polki choker", "22k hallmarked gold", "solitaire ring india", "bridal jewellery"],
     "noindex": true
   },
   "compliance": {
@@ -85,20 +97,26 @@
       "privacy": true,
       "terms": true,
       "refund": true,
-      "shipping": false
+      "shipping": true
     },
-    "legalLastUpdated": "2026-12-01",
-    "jurisdiction": "Pune, Maharashtra"
+    "legalLastUpdated": "2026-01-15",
+    "jurisdiction": "Jaipur, Rajasthan",
+    "gstin": "08AABCK1234F1Z5",
+    "grievanceOfficer": {
+      "name": "Devendra Singhania",
+      "email": "concierge@example.com"
+    }
   },
   "features": {
     "lite": false,
-    "smoothScroll": false,
+    "smoothScroll": true,
     "whatsappButton": true,
     "mobileCallBar": true,
     "themeToggle": true
   },
   "theme": {
-    "defaultMode": "light"
+    "defaultMode": "light",
+    "colorPreset": "champagne"
   },
   "demoBadge": {
     "enabled": true,
@@ -108,233 +126,358 @@
   "forms": {
     "endpoint": ""
   },
+  "store": {
+    "currency": "INR",
+    "currencyLocale": "en-IN",
+    "freeShippingThreshold": 25000,
+    "standardShippingFee": 750,
+    "whatsappProductTemplate": "Namaste! I would like to enquire about {product} ({variant}, SKU: {sku}, listed at {price}).",
+    "inquirySubjects": [
+      "Bridal Polki Consultation",
+      "Solitaire & Custom Engagement Ring",
+      "Sizing & Bespoke Order",
+      "Existing Order Support"
+    ],
+    "trustStrip": [
+      { "icon": "shield-check", "label": "BIS 916 HUID Hallmarked" },
+      { "icon": "truck", "label": "Insured Shipping" },
+      { "icon": "rotate-ccw", "label": "15-Day Easy Returns" },
+      { "icon": "credit-card", "label": "COD up to ₹50,000" }
+    ],
+    "sizeChart": {
+      "title": "Ring & Bangle Size Guide",
+      "subtitle": "Standard Indian sizing measurements for rings and kadas.",
+      "columns": ["Ring Size (IND)", "Inner Diameter (mm)", "Bangle Size (IND)", "Inner Diameter (mm)"],
+      "rows": [
+        ["10", "15.9 mm", "2.2", "54.0 mm"],
+        ["12", "16.5 mm", "2.4", "57.2 mm"],
+        ["14", "17.2 mm", "2.6", "60.3 mm"],
+        ["16", "17.8 mm", "2.8", "63.5 mm"]
+      ],
+      "note": "Complimentary first-year resizing is included on all gold and platinum rings."
+    }
+  },
+  "blocks": {
+    "trustBadges": {
+      "eyebrow": "The Atelier Promise",
+      "title": "Certified Purity & Insured Craft",
+      "subtitle": "Every creation is accompanied by government hallmarking and tamper-proof insured logistics."
+    },
+    "collections": {
+      "eyebrow": "Curated Houses",
+      "title": "Signature Collections",
+      "subtitle": "From heirloom Jaipur Jadau to minimalist 18K solitaires."
+    },
+    "featuredProducts": {
+      "eyebrow": "Editorial Selection",
+      "title": "Featured Pieces",
+      "subtitle": "Hover any piece to inspect its craftsmanship in detail."
+    },
+    "editorialStory": {
+      "eyebrow": "Johari Bazaar, Est. 1988",
+      "title": "Hand-Beaten Gold & Uncut Polki",
+      "subtitle": "Each bridal choker and solitaire mount is shaped by third-generation Jaipur karigars.",
+      "paragraphs": [
+        "At Kaveri Atelier, jewellery is never rushed off a casting line. Our master goldsmiths hand-forge 22-karat frames, set each syndicate polki over 24K kundan foil, and finish the reverse with hand-painted Jaipur meenakari.",
+        "Whether you are commissioning a bridal heirloom or selecting an everyday solitaire, every piece arrives with BIS HUID hallmarking and full laboratory certification."
+      ],
+      "cta": { "label": "Discover Our Atelier", "href": "/about" },
+      "image": {
+        "src": "/images/atelier-craft.webp",
+        "alt": "Master goldsmith hand-engraving a 22K gold ring at the Kaveri Atelier workbench",
+        "width": 1152,
+        "height": 864
+      }
+    },
+    "stats": {
+      "eyebrow": "By the Numbers",
+      "title": "Three Decades of Trust"
+    },
+    "reviews": {
+      "eyebrow": "Client Stories",
+      "title": "Worn & Cherished",
+      "subtitle": "Sample client impressions from Jaipur, Bengaluru, and New Delhi."
+    },
+    "faq": {
+      "eyebrow": "Client Concierge",
+      "title": "Frequently Asked Questions",
+      "subtitle": "Hallmarking, insured delivery, sizing, and lifetime buyback."
+    },
+    "team": {
+      "eyebrow": "The Custodians",
+      "title": "Master Gemologists & Karigars"
+    },
+    "cta": {
+      "title": "Commission a Private Viewing",
+      "subtitle": "Book a video consultation or visit our Johari Bazaar showroom for bridal and solitaire curation.",
+      "primary": { "label": "Book an Appointment", "href": "/contact" },
+      "secondary": { "label": "Browse All Pieces", "href": "/shop" }
+    }
+  },
   "pages": {
     "home": {
       "seo": {
-        "title": "Reliable local service in Pune",
-        "description": "Sample Business offers reliable, fairly priced local services in Pune. Call or WhatsApp to book a visit."
+        "title": "Kaveri Atelier — Jaipur Polki & Fine Jewellery",
+        "description": "Handcrafted 22K hallmarked gold, uncut polki, and IGI certified diamond jewellery from Jaipur."
       },
+      "sections": [
+        "hero",
+        "trustBadges",
+        "collections",
+        "featuredProducts",
+        "editorialStory",
+        "stats",
+        "reviews",
+        "faq",
+        "cta"
+      ],
       "hero": {
-        "eyebrow": "Serving Pune since 2015",
-        "title": "Reliable local service, done right the first time",
-        "subtitle": "Friendly experts, honest prices and on-time visits. Tell us what you need and we will take it from there.",
-        "primaryCta": { "label": "Book a visit", "href": "/contact" },
-        "secondaryCta": { "label": "Our services", "href": "/services" },
-        "highlights": ["Same-week appointments", "Transparent pricing", "Trained, verified staff"],
+        "eyebrow": "Jaipur Heritage · Fine Jewellery",
+        "title": "Heirlooms Shaped in Quiet Gold",
+        "subtitle": "Uncut syndicate polki, BIS HUID hallmarked 22K gold, and certified solitaires handcrafted in Johari Bazaar.",
+        "primaryCta": { "label": "Explore the Collection", "href": "/shop" },
+        "secondaryCta": { "label": "View Bridal Polki", "href": "/collections/bridal-polki" },
+        "highlights": [
+          "BIS 916 HUID Hallmarked",
+          "Insured Pan-India Delivery",
+          "15-Day Easy Exchange"
+        ],
         "image": {
-          "src": "/images/placeholder-hero.webp",
-          "alt": "Illustration of our team at work",
-          "width": 1200,
-          "height": 900
+          "src": "/images/hero-jewellery.webp",
+          "alt": "22K gold and uncut polki necklace resting on travertine stone and cream silk",
+          "width": 1152,
+          "height": 864
         }
+      }
+    },
+    "shop": {
+      "seo": {
+        "title": "Shop All Jewellery",
+        "description": "Filter and explore 22K gold necklaces, polki chokers, solitaire rings, and heirloom bangles."
       },
-      "services": {
-        "eyebrow": "What we do",
-        "title": "Services built around you",
-        "subtitle": "Pick a service to see what is included, or message us for something custom."
+      "header": {
+        "title": "The Jewellery Catalogue",
+        "subtitle": "Filter by category, metal purity, or sort to discover your next heirloom."
       },
-      "stats": {
-        "title": "Trusted by our neighbours"
+      "perPage": 6
+    },
+    "collections": {
+      "seo": {
+        "title": "Collections",
+        "description": "Explore Bridal Polki, Solitaire Diamonds, Everyday 22K Gold, and Heritage Jhumkas."
       },
-      "testimonials": {
-        "eyebrow": "Reviews",
-        "title": "What our customers say"
+      "header": {
+        "title": "Curated Collections",
+        "subtitle": "Four distinct houses of craftsmanship, united by certified purity."
+      }
+    },
+    "product": {
+      "seo": {
+        "title": "Jewellery Piece",
+        "description": "Handcrafted fine jewellery with BIS hallmarking and insured India delivery."
+      }
+    },
+    "checkout": {
+      "seo": {
+        "title": "Checkout",
+        "description": "Complete your insured jewellery order with Kaveri Atelier."
       },
-      "video": {
-        "eyebrow": "Watch",
-        "title": "See how we work",
-        "subtitle": "A two-minute look behind the scenes."
+      "header": {
+        "title": "Insured Checkout",
+        "subtitle": "Complimentary armoured delivery on orders above ₹25,000."
+      }
+    },
+    "orderSuccess": {
+      "seo": {
+        "title": "Order Confirmed",
+        "description": "Your Kaveri Atelier order has been received."
+      }
+    },
+    "wishlist": {
+      "seo": {
+        "title": "Your Wishlist",
+        "description": "Saved jewellery pieces from Kaveri Atelier."
       },
-      "faq": {
-        "eyebrow": "FAQ",
-        "title": "Questions, answered"
+      "header": {
+        "title": "Saved Pieces",
+        "subtitle": "Your curated shortlist of gold, polki, and diamond creations."
       },
-      "cta": {
-        "title": "Ready when you are",
-        "subtitle": "Call, WhatsApp or send a message. We usually reply within an hour on working days.",
-        "primary": { "label": "Contact us", "href": "/contact" },
-        "secondary": { "label": "View services", "href": "/services" }
+      "emptyTitle": "Your wishlist is currently empty",
+      "emptySubtitle": "Tap the heart icon on any piece in our boutique to save it for later.",
+      "emptyCta": { "label": "Explore the Shop", "href": "/shop" }
+    },
+    "search": {
+      "seo": {
+        "title": "Search Jewellery",
+        "description": "Search necklaces, rings, bangles, jhumkas, and collections."
+      },
+      "header": {
+        "title": "Search the Atelier",
+        "subtitle": "Find pieces by name, metal, category, or SKU."
       }
     },
     "about": {
       "seo": {
-        "title": "About us",
-        "description": "Meet the team behind Sample Business and learn how we work."
+        "title": "Our Atelier",
+        "description": "The story of Kaveri Atelier, our Jaipur karigars, and our commitment to certified purity."
       },
       "header": {
-        "title": "About Sample Business",
-        "subtitle": "A small, local team that cares about doing the job properly."
+        "title": "Our Jaipur Atelier",
+        "subtitle": "Preserving hand-beaten Jadau, meenakari, and modern diamond setting since 1988."
       },
+      "sections": ["story", "values", "team", "stats", "cta"],
       "story": {
-        "title": "Our story",
+        "title": "Crafted Slowly, Certified Forever",
         "paragraphs": [
-          "We started in 2015 with one simple promise: turn up on time, explain things clearly and charge a fair price.",
-          "Today our team serves hundreds of homes and businesses across Pune, and most of our new customers come from word of mouth."
+          "Founded in 1988 in the heart of Jaipur's Johari Bazaar, Kaveri Atelier began as a family workshop dedicated to uncut syndicate polki and hand-painted reverse meenakari.",
+          "Today, our third-generation karigars pair traditional hand-forging with precision IGI-certified diamond setting—creating pieces that feel effortless on the skin and endure for generations."
         ],
         "image": {
-          "src": "/images/placeholder-about.webp",
-          "alt": "Our team in the office",
-          "width": 1200,
-          "height": 900
+          "src": "/images/atelier-craft.webp",
+          "alt": "Master goldsmith hand-engraving a 22K gold ring at the Kaveri Atelier workbench",
+          "width": 1152,
+          "height": 864
         }
       },
       "values": {
-        "eyebrow": "How we work",
-        "title": "What you can expect",
+        "eyebrow": "Our Standards",
+        "title": "Why Discerning Collectors Choose Us",
         "items": [
-          { "icon": "clock", "title": "On time", "description": "We confirm a time slot and keep it." },
-          { "icon": "shield-check", "title": "Honest pricing", "description": "Clear quotes before any work starts." },
-          { "icon": "smile", "title": "Friendly team", "description": "Trained, verified and polite staff." }
+          {
+            "icon": "shield-check",
+            "title": "100% BIS HUID Hallmarked",
+            "description": "Every 22K and 18K gold piece is laser-marked with a traceable 6-digit HUID code."
+          },
+          {
+            "icon": "gem",
+            "title": "Conflict-Free Certified Stones",
+            "description": "Natural diamonds carry IGI or GIA dossiers; polki is sourced from verified syndicate lots."
+          },
+          {
+            "icon": "award",
+            "title": "Lifetime Buyback & Care",
+            "description": "100% prevailing gold-rate exchange plus complimentary annual polishing and prong checks."
+          }
         ]
-      },
-      "team": {
-        "eyebrow": "Team",
-        "title": "The people you will meet"
-      },
-      "stats": {
-        "title": "In numbers"
-      }
-    },
-    "services": {
-      "seo": {
-        "title": "Services",
-        "description": "Explore the services offered by Sample Business in Pune."
-      },
-      "header": {
-        "title": "Our services",
-        "subtitle": "Everything we offer, with clear pricing and no surprises."
-      },
-      "detail": {
-        "featuresTitle": "What is included",
-        "ctaTitle": "Interested in this service?",
-        "ctaSubtitle": "Call or WhatsApp us and we will help you book a convenient slot."
-      }
-    },
-    "gallery": {
-      "seo": {
-        "title": "Gallery",
-        "description": "Photos of our recent work and our workplace."
-      },
-      "header": {
-        "title": "Gallery",
-        "subtitle": "A look at our recent work."
       }
     },
     "faq": {
       "seo": {
-        "title": "Frequently asked questions",
-        "description": "Answers to common questions about our services, pricing and bookings."
+        "title": "Frequently Asked Questions",
+        "description": "Answers on BIS hallmarking, insured shipping, custom sizing, and returns."
       },
       "header": {
-        "title": "Frequently asked questions",
-        "subtitle": "Cannot find your answer? Call or WhatsApp us."
+        "title": "Client Care & FAQs",
+        "subtitle": "Everything you need to know about purity, delivery, and lifetime care."
       }
     },
     "contact": {
       "seo": {
-        "title": "Contact us",
-        "description": "Call, WhatsApp, email or visit Sample Business in Pune."
+        "title": "Contact & Showroom",
+        "description": "Book a private bridal or solitaire consultation at our Jaipur showroom or online."
       },
       "header": {
-        "title": "Contact us",
-        "subtitle": "We usually reply within an hour on working days."
+        "title": "Private Appointments & Concierge",
+        "subtitle": "Visit our Johari Bazaar showroom or connect with a gemologist over WhatsApp."
       },
       "form": {
-        "title": "Send us a message",
-        "subtitle": "Share a few details and we will get back to you."
+        "eyebrow": "Enquire",
+        "title": "Request a Consultation",
+        "subtitle": "Share the piece or occasion you have in mind and our concierge will reply within 2 business hours."
       },
       "info": {
-        "title": "Reach us directly"
+        "eyebrow": "Showroom",
+        "title": "Kaveri Atelier, Jaipur"
       },
       "map": {
-        "title": "Find us"
+        "eyebrow": "Directions",
+        "title": "Johari Bazaar, Jaipur"
       }
     }
   },
   "ui": {
-    "skipToContent": "Skip to main content",
+    "skipToContent": "Skip to content",
     "home": "Home",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "close": "Close",
     "breadcrumb": "Breadcrumb",
-    "menuTitle": "Menu",
-    "toggleTheme": "Toggle dark mode",
-    "callNow": "Call now",
+    "menuTitle": "Navigation",
+    "toggleTheme": "Toggle colour theme",
+    "callNow": "Call Concierge",
     "whatsapp": "WhatsApp",
     "whatsappAria": "Chat with us on WhatsApp",
-    "email": "Email us",
+    "email": "Email",
     "getDirections": "Get directions",
-    "learnMore": "Learn more",
+    "learnMore": "Explore",
     "viewAll": "View all",
-    "backToServices": "All services",
     "sampleBadge": "Sample",
-    "externalLinkSuffix": "(opens in a new tab)",
+    "externalLinkSuffix": "(opens in new tab)",
     "contactInfo": {
-      "phone": "Phone",
+      "phone": "Concierge",
       "email": "Email",
-      "address": "Address",
-      "hours": "Opening hours",
+      "address": "Showroom",
+      "hours": "Hours",
       "closed": "Closed"
     },
     "days": {
-      "Mo": "Monday",
-      "Tu": "Tuesday",
-      "We": "Wednesday",
-      "Th": "Thursday",
-      "Fr": "Friday",
-      "Sa": "Saturday",
-      "Su": "Sunday"
+      "Mo": "Mon",
+      "Tu": "Tue",
+      "We": "Wed",
+      "Th": "Thu",
+      "Fr": "Fri",
+      "Sa": "Sat",
+      "Su": "Sun"
     },
     "map": {
-      "load": "Show map",
-      "note": "The map is loaded from Google Maps only when you click.",
-      "iframeTitle": "Map showing our location"
+      "load": "Load showroom map",
+      "note": "Map loads from Google Maps only when you click.",
+      "iframeTitle": "Kaveri Atelier showroom map"
     },
     "video": {
       "play": "Play video"
     },
     "cookie": {
-      "message": "We use only essential cookies and local storage to run this site. Embedded maps and videos load only when you click them.",
-      "accept": "OK",
-      "decline": "Dismiss",
+      "message": "We use essential browser storage for your shopping bag, wishlist, and theme preference.",
+      "accept": "Accept",
+      "decline": "Decline",
       "policyLink": "Privacy policy"
     },
     "form": {
       "labels": {
-        "name": "Your name",
-        "phone": "Phone number",
-        "email": "Email",
-        "service": "Service",
-        "message": "How can we help?",
-        "consent": "I agree to be contacted about my enquiry and accept the privacy policy."
+        "name": "Full name",
+        "phone": "Phone or WhatsApp",
+        "email": "Email address",
+        "service": "Consultation topic",
+        "message": "Your message",
+        "consent": "I agree to be contacted regarding my enquiry."
       },
       "placeholders": {
-        "name": "Full name",
+        "name": "Ananya Sharma",
         "phone": "+91 98765 43210",
-        "email": "you@example.com",
-        "message": "Tell us a little about what you need"
+        "email": "ananya@example.com",
+        "message": "Tell us which piece or occasion you are looking for..."
       },
-      "optional": "optional",
-      "selectService": "Not sure yet",
-      "submit": "Send message",
-      "submitting": "Sending…",
-      "successTitle": "Thank you!",
-      "successMessage": "Your message has been received. We will get back to you shortly.",
-      "errorMessage": "Something went wrong. Please try again, or call or WhatsApp us.",
+      "optional": "(optional)",
+      "selectService": "Select a topic",
+      "submit": "Send Enquiry",
+      "submitting": "Sending...",
+      "successTitle": "Enquiry received",
+      "successMessage": "Thank you. Our Jaipur concierge will reach out shortly.",
+      "errorMessage": "Something went wrong. Please call or WhatsApp us directly.",
       "errors": {
         "required": "This field is required.",
         "invalidEmail": "Please enter a valid email address.",
         "invalidPhone": "Please enter a valid phone number.",
-        "tooShort": "This is too short.",
-        "tooLong": "This is too long.",
-        "consent": "Please accept to continue."
+        "tooShort": "Please enter a little more detail.",
+        "tooLong": "This entry is too long.",
+        "consent": "Please confirm your consent to be contacted."
       }
     },
     "footer": {
-      "contact": "Contact",
-      "legal": "Legal",
-      "followUs": "Follow us",
+      "contact": "Showroom",
+      "legal": "Policies",
+      "followUs": "Follow",
       "gstin": "GSTIN"
     },
     "legal": {
@@ -343,8 +486,136 @@
     "notFound": {
       "code": "404",
       "title": "Page not found",
-      "message": "The page you are looking for does not exist or has moved.",
-      "cta": "Back to home"
+      "message": "The page or piece you are looking for may have moved.",
+      "cta": "Return to Boutique"
+    },
+    "store": {
+      "bagLabel": "Shopping bag",
+      "bagTitle": "Your Bag",
+      "bagEmpty": "Your shopping bag is empty.",
+      "bagEmptyCta": "Browse Jewellery",
+      "wishlistLabel": "Wishlist",
+      "searchLabel": "Search",
+      "addToBag": "Add to Bag",
+      "addedToBag": "Added to Bag",
+      "outOfStock": "Sold Out",
+      "inStock": "In Stock · Ready to Ship",
+      "quickView": "Quick View",
+      "viewDetails": "View Full Details",
+      "wishlistAdd": "Save to Wishlist",
+      "wishlistRemove": "Remove from Wishlist",
+      "moveToBag": "Move to Bag",
+      "remove": "Remove",
+      "quantity": "Quantity",
+      "subtotal": "Subtotal",
+      "discount": "Coupon Discount",
+      "shipping": "Insured Shipping",
+      "freeShipping": "Complimentary",
+      "total": "Total",
+      "proceedToCheckout": "Proceed to Checkout",
+      "continueShopping": "Continue Shopping",
+      "sizeChart": "Size Guide",
+      "askWhatsapp": "Ask about this product",
+      "selectVariant": "Select Metal & Size",
+      "skuLabel": "SKU",
+      "specificationsTitle": "Specifications & Purity",
+      "careTitle": "Jewellery Care",
+      "relatedTitle": "You May Also Cherish",
+      "allCategories": "All Categories",
+      "allMetals": "All Metals",
+      "filterCategory": "Category",
+      "filterMetal": "Metal",
+      "clearFilters": "Clear Filters",
+      "sortBy": "Sort",
+      "sortOptions": {
+        "featured": "Featured",
+        "priceAsc": "Price: Low to High",
+        "priceDesc": "Price: High to Low",
+        "newest": "New Arrivals"
+      },
+      "showingResults": "Showing {count} pieces",
+      "previousPage": "Previous",
+      "nextPage": "Next",
+      "searchPlaceholder": "Search necklaces, rings, polki, 22K gold...",
+      "searchNoResults": "No pieces matched your search. Try another term or browse our collections.",
+      "coupon": {
+        "label": "Privilege Code",
+        "placeholder": "Try HERITAGE10",
+        "apply": "Apply",
+        "remove": "Remove",
+        "invalid": "Code not recognised. Try HERITAGE10 or ATELIER2500.",
+        "minOrderError": "Requires a minimum bag value of {min}.",
+        "appliedPrefix": "Applied:"
+      },
+      "checkout": {
+        "contactStep": "1. Contact Details",
+        "addressStep": "2. Insured Delivery Address",
+        "deliveryStep": "3. Delivery Method",
+        "paymentStep": "4. Payment Method (Demo)",
+        "placeOrder": "Complete Demo Order",
+        "placingOrder": "Confirming...",
+        "emptyBag": "Your bag is empty. Add a piece before checking out.",
+        "orderSummary": "Order Summary",
+        "fields": {
+          "fullName": "Full Name",
+          "phone": "Mobile Number",
+          "email": "Email Address",
+          "addressLine": "Street Address & Landmark",
+          "city": "City",
+          "state": "State",
+          "pincode": "PIN Code",
+          "notes": "Gift note or sizing request (optional)"
+        },
+        "deliveryMethods": [
+          {
+            "id": "insured-standard",
+            "title": "Insured Armoured Delivery (3–6 Days)",
+            "subtitle": "Complimentary above ₹25,000 · Tamper-evident parcel with OTP handoff",
+            "fee": 0
+          },
+          {
+            "id": "insured-express",
+            "title": "Priority Air Vault Courier (1–2 Days)",
+            "subtitle": "Dedicated express insured courier for metro cities",
+            "fee": 1500
+          },
+          {
+            "id": "showroom-pickup",
+            "title": "Johari Bazaar Showroom Pickup",
+            "subtitle": "Collect in person with complimentary fitting & styling",
+            "fee": 0
+          }
+        ],
+        "paymentMethods": [
+          {
+            "id": "upi",
+            "title": "UPI (GPay, PhonePe, BHIM)",
+            "subtitle": "Instant verified transfer — UI demo only"
+          },
+          {
+            "id": "card",
+            "title": "Credit / Debit Card",
+            "subtitle": "Visa, Mastercard, RuPay — UI demo only"
+          },
+          {
+            "id": "cod",
+            "title": "Cash on Delivery",
+            "subtitle": "Available on orders up to ₹50,000"
+          }
+        ]
+      },
+      "orderSuccess": {
+        "eyebrow": "Order Confirmed (Demo)",
+        "title": "Thank You for Choosing Kaveri Atelier",
+        "subtitle": "Your insured order reference has been generated. This is a UI-only storefront demo; no payment was charged.",
+        "referenceLabel": "Order Reference",
+        "itemsLabel": "Pieces Ordered",
+        "deliveryLabel": "Delivery Method",
+        "paymentLabel": "Payment Method",
+        "totalLabel": "Order Total",
+        "backToShop": "Continue Exploring",
+        "contactConcierge": "Message Concierge"
+      }
     }
   }
 }
