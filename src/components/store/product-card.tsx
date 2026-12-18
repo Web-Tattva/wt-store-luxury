@@ -71,7 +71,7 @@ export function ProductCard({
           }
           aria-label={wishlisted ? storeUi.wishlistRemove : storeUi.wishlistAdd}
           aria-pressed={wishlisted}
-          className="absolute top-2.5 right-2.5 inline-flex size-10 items-center justify-center rounded-full bg-background/90 text-foreground shadow-sm transition-colors hover:bg-background"
+          className="absolute top-2.5 right-2.5 inline-flex size-10 items-center justify-center rounded-full bg-background/90 text-foreground shadow-sm transition-all hover:bg-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 active:scale-95"
         >
           <Heart
             className={cn("size-4", wishlisted && "fill-primary text-primary")}
@@ -83,7 +83,7 @@ export function ProductCard({
           <button
             type="button"
             onClick={() => openQuickView(product)}
-            className="inline-flex min-h-10 w-full items-center justify-center gap-2 rounded-md bg-background/95 px-4 text-xs font-medium tracking-wider text-foreground uppercase shadow-md transition-colors hover:bg-primary hover:text-primary-foreground"
+            className="inline-flex min-h-10 w-full items-center justify-center gap-2 rounded-md bg-background/95 px-4 text-xs font-medium tracking-wider text-foreground uppercase shadow-md transition-all hover:bg-primary hover:text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 active:scale-[0.98]"
           >
             <Eye className="size-3.5" aria-hidden="true" />
             {storeUi.quickView}
@@ -96,7 +96,7 @@ export function ProductCard({
           {product.category}
         </p>
         <h3 className="font-heading text-lg leading-snug font-semibold">
-          <Link href={productPath(product.slug)} className="hover:text-primary">
+          <Link href={productPath(product.slug)} className="rounded-sm hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2">
             {product.title}
           </Link>
         </h3>

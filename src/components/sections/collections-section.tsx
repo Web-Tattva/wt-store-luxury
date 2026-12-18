@@ -35,7 +35,7 @@ export function CollectionsSection({
             <Reveal key={collection.slug} delay={i * 0.05}>
               <Link
                 href={collectionPath(collection.slug)}
-                className="group flex h-full flex-col overflow-hidden rounded-lg border bg-card shadow-sm transition-shadow hover:shadow-md"
+                className="group flex h-full flex-col overflow-hidden rounded-lg border bg-card shadow-sm transition-shadow hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
               >
                 <div className="relative aspect-[3/4] overflow-hidden bg-surface">
                   <Image
